@@ -20,4 +20,3 @@ void setup() {
 
 ```
 After you have been setting up the codec you can set up I2S and output the audio.
-Check the [documentation](https://pschatzmann.github.io/arduino-audio-driver/html/group__audio__driver.html) for all available boards. They can be found in the Variables section.
