@@ -1,5 +1,5 @@
 A __board__ definition consists of a __driver__ and some optional __pin definitions__. 
-We provide the predefined boards with the help of some global objects: e.g. LyratV43. The available boards can be found in the Variables Section of the [documentation](https://pschatzmann.github.io/arduino-audio-driver/html/group__audio__driver.html).
+We provide the predefined boards, drivers and pin definitions with the help of some global objects: e.g. LyratV43. The available objects can be found in the __Variables__ section of the [documentation](https://pschatzmann.github.io/arduino-audio-driver/html/group__audio__driver.html).
 
 
 You can easily define some new boards by assigning a existing driver object and optionally add your pin definitions. 
