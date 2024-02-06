@@ -1,3 +1,3 @@
 - [Introduction](https://github.com/pschatzmann/arduino-audio-driver/wiki/Introduction)
 - [Stand‐Alone: Predefined Boards](https://github.com/pschatzmann/arduino-audio-driver/wiki/Stand%E2%80%90Alone:-Predefined-Boards)
-- Logging
+- [Logging](https://github.com/pschatzmann/arduino-audio-driver/wiki/Logging)
