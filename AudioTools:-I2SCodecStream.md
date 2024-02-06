@@ -20,4 +20,4 @@ void setup() {
 }  
 
 ```
-[Examples](https://github.com/pschatzmann/arduino-audio-driver/tree/main/examples/audiotools)
+Please have a look at the related [Examples](https://github.com/pschatzmann/arduino-audio-driver/tree/main/examples/audiotools)
