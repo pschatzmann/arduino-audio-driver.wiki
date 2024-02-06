@@ -23,3 +23,4 @@ void setup() {
 Please have a look at the related [Examples](https://github.com/pschatzmann/arduino-audio-driver/tree/main/examples/audiotools) that show e.g. how to define your custom board:
 - Using a [standard board](https://github.com/pschatzmann/arduino-audio-driver/blob/main/examples/audiotools/audiotools-standard/audiotools-standard.ino)
 - Using a [custom board with pins defined](https://github.com/pschatzmann/arduino-audio-driver/blob/main/examples/audiotools/audiotools-custom-max/audiotools-custom-max.ino)
+- Using a [custom board w/o pin definitions](https://github.com/pschatzmann/arduino-audio-driver/blob/main/examples/audiotools/audiotools-custom-min/audiotools-custom-min.ino)
