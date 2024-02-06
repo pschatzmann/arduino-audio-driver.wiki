@@ -20,3 +20,7 @@ void setup() {
 
 ```
 After you have been setting up the codec you can set up I2S and output the audio.
+E.g.
+- [ESP32](https://espressif-docs.readthedocs-hosted.com/projects/arduino-esp32/en/latest/api/i2s.html)
+- [RP2040](https://arduino-pico.readthedocs.io/en/latest/i2s.html)
+
