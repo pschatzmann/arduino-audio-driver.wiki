@@ -1,7 +1,7 @@
 The goal of this project is to provide an easy API to configure different audio codec chips. These chips need to be __configured via an I2C connection__ before the audio data can be sent with the help of I2S.
 
 A __board__ definition consists of a codec chip specific __driver__ and some optional board specific __pin definitions__. 
-We provide the predefined boards, drivers and pin definitions with the help of some global objects: e.g. LyratV43. The available objects can be found in the __Variables__ section of the [documentation](https://pschatzmann.github.io/arduino-audio-driver/html/group__audio__driver.html).
+We provide predefined boards, drivers and pin definitions with the help of some global objects: e.g. LyratV43. The available objects can be found in the __Variables__ section of the [documentation](https://pschatzmann.github.io/arduino-audio-driver/html/group__audio__driver.html).
 
 
 You can easily define some new boards by assigning a existing driver object and optionally add your pin definitions. 
