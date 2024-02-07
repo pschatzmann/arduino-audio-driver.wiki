@@ -6,7 +6,7 @@ You can also easily define your custom boards by defining the __driver__ and you
 #include "AudioBoard.h"
 
 DriverPins my_pins;
-AudioBoard board(&AudioDriverES8388, my_pins);
+AudioBoard board(AudioDriverES8388, my_pins);
 
 void setup() {
   // add i2c codec pins: scl, sda, port
