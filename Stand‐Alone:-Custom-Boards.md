@@ -14,7 +14,7 @@ void setup() {
   // add i2s pins: mclk, bclk, ws, data_out, data_in
   my_pins.addI2S(CODEC, 0, 27, 26, 25, 35);
   // add other pins: PA on gpio 21
-  my_pins.addPin(PA, 21);
+  my_pins.addPin(PA, 21, PinLogic::Output);
 
   // configure codec
   CodecConfig cfg;
