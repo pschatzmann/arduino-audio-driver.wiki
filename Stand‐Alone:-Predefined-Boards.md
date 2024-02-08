@@ -25,3 +25,48 @@ E.g.
 - [RP2040](https://arduino-pico.readthedocs.io/en/latest/i2s.html)
 - [SAMD](https://docs.arduino.cc/learn/built-in-libraries/i2s/)
 
+
+## Behind the Scene
+
+As a reference, I show here how the AudioKit has been defined:
+
+```C++
+
+// the driver instance
+static AudioDriverES8388Class AudioDriverES8388;
+
+// the pins class and instance
+class PinsAudioKitEs8388v1Class : public DriverPins {
+public:
+  PinsAudioKitEs8388v1Class() {
+    // sd pins
+    addSPI(ESP32PinsSD);
+    // add i2c codec pins: scl, sda, port, frequency
+    addI2C(PinFunction::CODEC, 32, 33, 0x20);
+    // add i2s pins: mclk, bck, ws,data_out, data_in ,(port)
+    addI2S(PinFunction::CODEC, 0, 27, 25, 26, 35);
+
+    // add other pins
+    addPin(PinFunction::KEY, 36, PinLogic::Input, 1);
+    addPin(PinFunction::KEY, 13, PinLogic::Input, 2);
+    addPin(PinFunction::KEY, 19, PinLogic::Input, 3);
+    addPin(PinFunction::KEY, 23, PinLogic::Input, 4);
+    addPin(PinFunction::KEY, 18, PinLogic::Input, 5);
+    addPin(PinFunction::KEY, 5, PinLogic::Input, 6);
+    addPin(PinFunction::AUXIN_DETECT, 12, PinLogic::InputActiveLow);
+    addPin(PinFunction::HEADPHONE_DETECT, 39, PinLogic::InputActiveLow);
+    addPin(PinFunction::PA, 21, PinLogic::Output);
+    addPin(PinFunction::LED, 22, PinLogic::Output);
+  }
+};
+
+static PinsAudioKitEs8388v1Class PinsAudioKitEs8388v1;
+
+// the board definition
+static AudioBoard AudioKitEs8388V1{&AudioDriverES8388, PinsAudioKitEs8388v1};
+
+```
+
+
+
+
