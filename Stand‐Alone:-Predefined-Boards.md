@@ -1,6 +1,6 @@
 You can use this library stand alone w/o the audio tools to initialize the codec chip by using the predefined boards. 
 
-E.g. the following code is setting up and starting the codec on a Lyrat board:
+E.g. the following code is setting up and starting the codec on an __AudioKit__ board:
 
 ```C++
 
@@ -14,7 +14,7 @@ void setup() {
   cfg.i2s.rate = RATE_44K;
   //cfg.i2s.fmt = I2S_NORMAL;
   //cfg.i2s.mode = MODE_SLAVE; 
-  LyratV43.begin(cfg);   
+  AudioKitEs8388V1.begin(cfg);   
 
 }
 
@@ -63,7 +63,7 @@ public:
 static PinsAudioKitEs8388v1Class PinsAudioKitEs8388v1;
 
 // the board definition
-static AudioBoard AudioKitEs8388V1{&AudioDriverES8388, PinsAudioKitEs8388v1};
+static AudioBoard AudioKitEs8388V1{AudioDriverES8388, PinsAudioKitEs8388v1};
 
 ```
 
