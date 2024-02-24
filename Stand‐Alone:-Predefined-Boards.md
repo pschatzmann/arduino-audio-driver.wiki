@@ -8,8 +8,8 @@ E.g. the following code is setting up and starting the codec on an __AudioKit__ 
 
 void setup() {
   CodecConfig cfg;
-  cfg.adc_input = ADC_INPUT_LINE1;
-  cfg.dac_output = DAC_OUTPUT_ALL;
+  cfg.input_device = ADC_INPUT_LINE1;
+  cfg.utput_device = DAC_OUTPUT_ALL;
   cfg.i2s.bits = BIT_LENGTH_16BITS;
   cfg.i2s.rate = RATE_44K;
   //cfg.i2s.fmt = I2S_NORMAL;
