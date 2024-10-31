@@ -3,6 +3,7 @@ The functionality has a built in logger. The default log level has been set to W
 
 ```C++
 
-  LOGLEVEL_AUDIODRIVER = AudioDriverDebug; // or AudiDriverInfo, AudioDriverWarning, AudioDriverError
+  AudioDriverLogger.begin(Serial,AudioDriverLogLevel::Info); // Use: Debug, Info, Warning, Error
+
 
 ```
