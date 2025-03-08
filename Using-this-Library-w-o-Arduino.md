@@ -8,5 +8,8 @@ In this case you need to __provide the implementation__ for the following "C" me
 - void __digitalWrite__(int, int);
 - void __delay__(uint32_t);
 
-
+The following restrictions apply:
+- Drivers that use SPI are not supported (AD1938)
+- Touch Pins are not supported (LyraT)
+- Pins using analogRead() are not supported (LyraTMini)
 
