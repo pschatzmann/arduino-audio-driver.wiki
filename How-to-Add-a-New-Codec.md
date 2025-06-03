@@ -1,5 +1,5 @@
 
-This guide explains the steps required to add support for a new audio codec to the [arduino-audio-driver](https://github.com/pschatzmann/arduino-audio-driver) library.
+This guide explains the steps required to add support for a board and new audio codec to the [arduino-audio-driver](https://github.com/pschatzmann/arduino-audio-driver) library.
 
 ## 1. Prepare Your Codec Source Files
 
