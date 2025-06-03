@@ -110,7 +110,7 @@ void setup() {
   Wire.setPins(sda_pin, scl_pin);
   Wire.begin();
 
-  auto config = i2sStream.defaultConfig(TX_MODE);
+  auto config = i2s.defaultConfig(TX_MODE);
   config.pin_bck = 14;
   config.pin_ws = 15;
   config.pin_data = 22;
@@ -118,7 +118,7 @@ void setup() {
   // config.i2s_format = I2S_STD_FORMAT; // default format
   // config.is_master = true; // default esp32 is master
 
-  i2sStream.begin(config);
+  i2s.begin(config);
 
 }
 ```
