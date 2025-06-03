@@ -102,6 +102,27 @@ static AudioBoard YourBoard{AudioDriverYourDriverClass, PinsYourBoardClass}; // 
 - Test your codec with supported hardware.
 - You can use the [example audiokit sketches from the AudioTools project](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit): Just replace AudioKitEs8388V1 with the AudioBoard defined in step 4
 
+For generic drivers w/o pin definitions you need to set up the pins in your sketch. e.g.
+```C++
+
+I2SCodecStream i2s(GenericYourDriver);
+void setup() {
+  Wire.setPins(sda_pin, scl_pin);
+  Wire.begin();
+
+  auto config = i2sStream.defaultConfig(TX_MODE);
+  config.pin_bck = 14;
+  config.pin_ws = 15;
+  config.pin_data = 22;
+  // config.pin_mck = 0; // optional master clock pin
+  // config.i2s_format = I2S_STD_FORMAT; // default format
+  // config.is_master = true; // default esp32 is master
+
+  i2sStream.begin(config);
+
+}
+```
+
 
 ## 6. Contribute
 
