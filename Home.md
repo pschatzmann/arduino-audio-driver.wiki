@@ -3,4 +3,4 @@
 - [Stand‐Alone: Predefined Boards](https://github.com/pschatzmann/arduino-audio-driver/wiki/Stand%E2%80%90Alone:-Predefined-Boards)
 - [Stand‐Alone: Custom Boards](https://github.com/pschatzmann/arduino-audio-driver/wiki/Stand%E2%80%90Alone:-Custom-Boards)
 - [Using this Library w/o Arduino](https://github.com/pschatzmann/arduino-audio-driver/wiki/Using-this-Library-w-o-Arduino)
-. [How to add a new Board/Codec](https://github.com/pschatzmann/arduino-audio-driver/wiki/How-to-Add-a-New-Codec)
+- [How to add a new Codec/Board](https://github.com/pschatzmann/arduino-audio-driver/wiki/How-to-Add-a-New-Codec)
