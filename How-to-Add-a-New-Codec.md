@@ -34,13 +34,17 @@ class AudioDriverYourDriverClass : public AudioDriver {
   };
 
  protected:
+  /// setup the codec
   bool init(codec_config_t codec_cfg) {
     return xxxx_init(&codec_cfg, getI2C(), getI2CAddress()) == RESULT_OK;
   }
+  /// Shut down the codec 
   bool deinit() { return xxxx_deinit() == RESULT_OK; }
+  /// Use DAC, ADC or both
   bool controlState(codec_mode_t mode) {
     return xxxx_ctrl_state_active(mode, true) == RESULT_OK;
   }
+  /// Setup i2s basied on sample rate, bits, channels, format, master/slave
   bool configInterface(codec_mode_t mode, I2SDefinition iface) {
     return xxxx_config_i2s(mode, &iface) == RESULT_OK;
   }
