@@ -7,9 +7,8 @@ This guide explains the steps required to add support for a new audio codec to t
 2. **Add your codec implementation files** (e.g., `mycodec.c`, `mycodec.h`) to this folder.
    - Use existing codecs (e.g., `src/Driver/wm8960/`) as a reference for structure.
 
-**Header-only implementations are preferred for new codecs. Existing codecs are planned be migrated to header-only in the future.**
-
-If your codec uses I2C or SPI, use the platform abstraction APIs provided in Platforms (e.g., `API_I2C.h`). Do **not** use platform-specific or Arduino specific code directly in your codec implementation.
+- Header-only implementations are preferred for new codecs. Existing codecs are planned be migrated to header-only in the future.
+- If your codec uses I2C or SPI, use the platform abstraction APIs provided in Platforms (e.g., `API_I2C.h`). Do **not** use platform-specific or Arduino specific code directly in your codec implementation.
 
 ---
 
