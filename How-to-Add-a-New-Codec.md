@@ -54,7 +54,7 @@ Refer to the existing drivers in Driver.h for more detailed examples.
 
 ## 3. Optionally add Your Pin Definition
 
-If your platfomrm comes with hardocded pins, add a new DriverPins subclass to the [DriverPins.h](https://github.com/pschatzmann/arduino-audio-driver/blob/main/src/DriverPins.h) and a global static variable that can be used in your sketch.
+If your audio baord comes with hardocded pins, add a new DriverPins subclass to the [DriverPins.h](https://github.com/pschatzmann/arduino-audio-driver/blob/main/src/DriverPins.h) and a global static variable that can be used in your sketch.
 
 ```C++
 
