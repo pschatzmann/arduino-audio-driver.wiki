@@ -9,8 +9,7 @@ This guide explains the steps required to add support for a new audio codec to t
 
 **Header-only implementations are preferred for new codecs. Existing codecs are planned be migrated to header-only in the future.**
 
-If your codec uses I2C or SPI, use the platform abstraction APIs provided in Platforms (e.g., `API_I2C.h`).  
-- Do **not** use platform-specific or Arduino specific code directly in your codec implementation.
+If your codec uses I2C or SPI, use the platform abstraction APIs provided in Platforms (e.g., `API_I2C.h`). Do **not** use platform-specific or Arduino specific code directly in your codec implementation.
 
 ---
 
