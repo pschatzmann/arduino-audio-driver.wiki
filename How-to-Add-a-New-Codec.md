@@ -3,7 +3,7 @@ This guide explains the steps required to add support for a new audio codec to t
 
 ## 1. Prepare Your Codec Source Files
 
-1. **Create a new folder** for your codec under Driver (e.g., `src/Driver/mycodec/`).
+1. **Create a new folder** for your codec under [Driver](https://github.com/pschatzmann/arduino-audio-driver/tree/main/src/Driver) (e.g., `src/Driver/mycodec/`).
 2. **Add your codec implementation files** (e.g., `mycodec.c`, `mycodec.h`) to this folder.
    - Use existing codecs (e.g., `src/Driver/wm8960/`) as a reference for structure.
 
