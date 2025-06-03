@@ -91,7 +91,7 @@ static PinsYourBoardClass PinsYourBoardPins;
 ```
 
 ## 4. Global Static Variable for Your Board (or Generic Driver)
-Add an entry at the end of into [AudioBoard.h](https://github.com/pschatzmann/arduino-audio-driver/blob/main/src/AudioBoard.h) to create a static varialbe for your baord. E.g:
+Add an entry at the end of [AudioBoard.h](https://github.com/pschatzmann/arduino-audio-driver/blob/main/src/AudioBoard.h) to create a static varialbe for your baord. E.g:
 ```C++
 static AudioBoard GenericYourDriver{AudioDriverYourDriverClass, NoPins}; // or PinsYourBoardClass
 ```
