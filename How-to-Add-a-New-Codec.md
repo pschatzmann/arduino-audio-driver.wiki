@@ -106,6 +106,7 @@ For generic drivers w/o pin definitions you need to set up the pins in your sket
 ```C++
 
 I2SCodecStream i2s(GenericYourDriver);
+
 void setup() {
   Wire.setPins(sda_pin, scl_pin);
   Wire.begin();
@@ -122,7 +123,7 @@ void setup() {
 
 }
 ```
-
+See [this Wiki](https://github.com/pschatzmann/arduino-audio-tools/wiki/Audio-Boards) for further info.
 
 ## 6. Contribute
 
