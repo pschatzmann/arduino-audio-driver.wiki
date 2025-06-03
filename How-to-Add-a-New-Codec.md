@@ -100,7 +100,8 @@ static AudioBoard YourBoard{AudioDriverYourDriverClass, PinsYourBoardClass}; // 
 ## 5. Testing
 
 - Test your codec with supported hardware.
-- If possible, provide example sketches or test code.
+- You can use the [example audiokit sketches from the AudioTools project](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-audiokit): Just replace AudioKitEs8388V1 with the AudioBoard defined in step 4
+
 
 ## 6. Contribute
 
