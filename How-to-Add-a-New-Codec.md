@@ -94,6 +94,7 @@ static PinsYourBoardClass PinsYourBoardPins;
 Add an entry at the end of [AudioBoard.h](https://github.com/pschatzmann/arduino-audio-driver/blob/main/src/AudioBoard.h) to create a static varialbe for your baord. E.g:
 ```C++
 static AudioBoard GenericYourDriver{AudioDriverYourDriverClass, NoPins}; // or PinsYourBoardClass
+static AudioBoard YourBoard{AudioDriverYourDriverClass, PinsYourBoardClass}; // if baord has defined pins 
 ```
 
 ## 5. Testing
