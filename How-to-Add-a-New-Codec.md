@@ -54,7 +54,7 @@ Refer to the existing drivers in Driver.h for more detailed examples.
 
 ## 3. Optionally add Pin Definition
 
-If your platfomrm comes with hardocded pins, add a new DriverPins subclass to the [DriverPins.h](https://github.com/pschatzmann/arduino-audio-driver/blob/main/src/DriverPins.h)
+If your platfomrm comes with hardocded pins, add a new DriverPins subclass to the [DriverPins.h](https://github.com/pschatzmann/arduino-audio-driver/blob/main/src/DriverPins.h) and a global static variable that can be used in your sketch.
 
 ```C++
 
@@ -90,10 +90,10 @@ class PinsYourBoardClass : public DriverPins {
 static PinsYourBoardClass PinsYourBoardPins;
 ```
 
-## 4. Platform Abstraction
-Add an entry into AudioBoard.h to create a static varialbe for your baord. E.g:
+## 4. Global Static Variable for Your Board (or Generic Driver)
+Add an entry at the end of into [AudioBoard.h](https://github.com/pschatzmann/arduino-audio-driver/blob/main/src/AudioBoard.h) to create a static varialbe for your baord. E.g:
 ```C++
-static YourBoard GenericYourDriver{AudioDriverYourDriverClass, NoPins}; // or PinsYourBoardClass
+static AudioBoard GenericYourDriver{AudioDriverYourDriverClass, NoPins}; // or PinsYourBoardClass
 ```
 
 ## 5. Testing
