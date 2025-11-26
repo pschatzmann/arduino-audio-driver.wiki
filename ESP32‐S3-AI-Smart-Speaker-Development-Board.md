@@ -1,4 +1,7 @@
 ## Board
+
+BoardName: **ESP32S3AISmartSpeaker**
+
 ![ESP32-S3-AI-Smart-Speaker-Development-Board](https://github.com/user-attachments/assets/b0f19580-2c21-4379-a39a-dc0d936a01f7)
 
 
