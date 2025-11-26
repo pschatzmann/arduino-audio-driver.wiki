@@ -6,4 +6,4 @@
 - [How to add a new Codec/Board](https://github.com/pschatzmann/arduino-audio-driver/wiki/How-to-Add-a-New-Codec)
 
 - Predefined Boards
-  - ESP32-S3 AI Smart Speaker Development Board
+  - [ESP32-S3 AI Smart Speaker Development Board](https://github.com/pschatzmann/arduino-audio-driver/wiki/ESP32%E2%80%90S3-AI-Smart-Speaker-Development-Board)
