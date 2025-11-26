@@ -7,3 +7,6 @@ BoardName: **ESP32S3AISmartSpeaker**
 
 ## Pins
 ![SmartSpeaker](https://github.com/user-attachments/assets/15fc9565-734e-4b82-9a2a-2cd2ed1bba02)
+
+## Instructions
+- [Battery Installation](https://www.youtube.com/watch?v=0EZaJLG8ixc)
