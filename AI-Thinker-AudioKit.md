@@ -1,4 +1,4 @@
-Board: 
+Boards: 
 - AudioKitAC101
 - AudioKitEs8388V1
 - AudioKitEs8388V2
