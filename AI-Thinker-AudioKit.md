@@ -3,7 +3,7 @@ Board:
 - AudioKitEs8388V1
 - AudioKitEs8388V2
 
-The AudioKit comes with different codec chips and pin assignements.
+The AudioKit comes with different codec chips and pin assignements: The AudioKitEs8388V1 is the most likely one to work, if this is not working try the other options.
 
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/734d31d2-87fa-4e35-ad1b-296c2c902f47" />
 
