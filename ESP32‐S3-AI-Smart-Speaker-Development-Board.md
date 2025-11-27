@@ -13,7 +13,7 @@ BoardName: **ESP32S3AISmartSpeaker**
 
 ### RTC
 
-Use any PCF85063A library and setup the pins with Wire.begin(11, 10);
+Use any PCF85063A library (e.g. PCF85063A-SOLDERED) and setup the pins with Wire.begin(11, 10);
 
 
 
