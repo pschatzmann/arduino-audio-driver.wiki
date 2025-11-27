@@ -10,3 +10,10 @@ BoardName: **ESP32S3AISmartSpeaker**
 
 ## Instructions
 - [Battery Installation](https://www.youtube.com/watch?v=0EZaJLG8ixc)
+
+### RTC
+
+Use any PCF85063A library and setup the pins with Wire.begin(11, 10);
+
+
+
