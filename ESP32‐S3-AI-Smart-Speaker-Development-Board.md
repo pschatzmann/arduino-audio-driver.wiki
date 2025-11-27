@@ -16,10 +16,11 @@ BoardName: **ESP32S3AISmartSpeaker**
 - Use any PCF85063A library (e.g. PCF85063A-SOLDERED) and 
 - setup the pins with Wire.begin(11, 10);
 
-### LED
+### LEDs
 
 - I recommend to use the Adafruit Neopixel Library
 - Use any example sketch
+- Make sure to use the following parameters to set up the leds:
 
 ```C++
 // Which pin on the Arduino is connected to the NeoPixels?
