@@ -13,7 +13,25 @@ BoardName: **ESP32S3AISmartSpeaker**
 
 ### RTC
 
-Use any PCF85063A library (e.g. PCF85063A-SOLDERED) and setup the pins with Wire.begin(11, 10);
+- Use any PCF85063A library (e.g. PCF85063A-SOLDERED) and 
+- setup the pins with Wire.begin(11, 10);
+
+### LED
+
+- I recommend to use the Adafruit Neopixel Library
+- Use any example sketch
+
+```C++
+// Which pin on the Arduino is connected to the NeoPixels?
+#define LED_PIN    38
+
+// How many NeoPixels are attached to the Arduino?
+#define LED_COUNT 6
+
+// Declare our NeoPixel strip object:
+Adafruit_NeoPixel strip(LED_COUNT, LED_PIN, NEO_GRB + NEO_KHZ800);
+```
+
 
 
 
