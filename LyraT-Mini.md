@@ -1,5 +1,7 @@
 Board: LyratMini
 
+The LyraTMini Board is a Mono Audio Board with an ES8311 Codec Chip.
+
 <img width="450" height="323" alt="image" src="https://github.com/user-attachments/assets/33ade9f8-68d7-4142-9d48-fc2a356e2569" />
 
 
