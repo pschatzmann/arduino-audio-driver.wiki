@@ -6,3 +6,7 @@ Board: LyratMini
 ### Documentation
 
 - [Reference Documentation](https://docs.espressif.com/projects/esp-adf/en/latest/design-guide/dev-boards/get-started-esp32-lyrat-mini.html)
+
+### Examples
+
+- [AudioTools LyraT Mini Examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-custom-boards/lyrat-mini)
