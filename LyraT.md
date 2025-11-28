@@ -1,7 +1,6 @@
 Boards:
 - LyratV42
 - LyratV43
-- LyratMini
 
 The [Lyrat Board](https://docs.espressif.com/projects/esp-adf/en/latest/design-guide/dev-boards/get-started-esp32-lyrat.html) comes in different versions with different pin assigments.
 
