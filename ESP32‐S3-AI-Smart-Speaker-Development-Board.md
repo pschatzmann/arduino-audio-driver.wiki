@@ -27,7 +27,7 @@ I needed to extend this framework to provide it's own digitalWrite and digitalRe
 
 ## Examples
 
-- Basic Usage Examples can be found in the [AudioTools project](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-custom-boards/esp32-s3-ai-smart-speaker). 
+- Basic Usage Examples for each component can be found in the [AudioTools project](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-custom-boards/esp32-s3-ai-smart-speaker). 
 - Apart from this you can use any [other example](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples) by just using the right Audio Source or Sink class!
 
 ## Pins
