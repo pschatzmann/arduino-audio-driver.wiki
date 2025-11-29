@@ -2,7 +2,18 @@
 
 BoardName: **ESP32S3AISmartSpeaker**
 
-This board provides some nice functionality. The only stumbling block was that a TCA9555 port extender was used for some critcal pins, so they can't be used with the regular Arduino digitalWrite() and digitalRead(). 
+This board provides some nice functionality:
+- ES8311 Codec DAC Chip
+- ES7210 Codec ADC Chip with stereo microphones
+- SD Card
+- 6 Neopixel Multicolor LEDs
+- A PCF85063A Real Time Clock
+- 3 User Definable Keys  
+- GPIO interface
+- camera interface
+- lcd interface
+
+The only stumbling block is that a TCA9555 port extender was used for some critcal pins, so they can't be used with the regular Arduino digitalWrite() and digitalRead(). 
 
 I needed to extend this framework to provide it's own digitalWrite and digitalRead which can be used with both, the regular and the extended pins (see [this example](https://github.com/pschatzmann/arduino-audio-tools/blob/main/examples/examples-custom-boards/esp32-s3-ai-smart-speaker/test-exio/test-exio.ino))!
 
