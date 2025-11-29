@@ -10,7 +10,7 @@ BoardName: **ESP32S3AISmartSpeaker**
 
 ## Instructions
 - [Battery Installation](https://www.youtube.com/watch?v=0EZaJLG8ixc)
-- [Reference Documentatio](https://www.waveshare.com/wiki/ESP32-S3-AUDIO-Board)
+- [Reference Documentation](https://www.waveshare.com/wiki/ESP32-S3-AUDIO-Board)
 
 ### RTC
 
