@@ -2,7 +2,9 @@
 
 BoardName: **ESP32S3AISmartSpeaker**
 
-This board provides some nice functionality. The only stumbling block was that a TCA9555 port extender was used for some critcal pins, so they can't be used with the regular Arduino digitalWrite and digitalRead. I needed to extend this framework to provide it's own digitalWrite and digitalRead which can be used with both, the regular and the extended pins!
+This board provides some nice functionality. The only stumbling block was that a TCA9555 port extender was used for some critcal pins, so they can't be used with the regular Arduino digitalWrite() and digitalRead(). 
+
+I needed to extend this framework to provide it's own digitalWrite and digitalRead which can be used with both, the regular and the extended pins!
 
 ![ESP32-S3-AI-Smart-Speaker-Development-Board](https://github.com/user-attachments/assets/b0f19580-2c21-4379-a39a-dc0d936a01f7). 
 
