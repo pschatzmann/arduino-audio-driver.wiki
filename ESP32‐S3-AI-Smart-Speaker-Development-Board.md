@@ -12,6 +12,10 @@ BoardName: **ESP32S3AISmartSpeaker**
 - [Battery Installation](https://www.youtube.com/watch?v=0EZaJLG8ixc)
 - [Reference Documentation](https://www.waveshare.com/wiki/ESP32-S3-AUDIO-Board)
 
+## Examples
+
+- Basic Usage Examples can be found in the [AudioTools project](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-custom-boards/esp32-s3-ai-smart-speaker). Apart from this you can use any other example from the project by just using the right input or output class!
+
 
 
 
