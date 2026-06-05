@@ -4,7 +4,7 @@ In Arduino and other microcontroller frameworks the pins are defined as integers
 
 So when using Zephyr this project is used to link the devices with the corresponding device tree definitions.
 
-
+```C++
 #include "AudioBoard.h"
 
 DriverPins my_pins;
@@ -28,3 +28,6 @@ void setup() {
   //cfg.i2s.mode = MODE_SLAVE; 
   board.begin(cfg);   
 }
+```
+
+
