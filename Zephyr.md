@@ -38,7 +38,7 @@ The predefined boards for zephyr can be found in the "DevicesZephyr" directory. 
 
 ```C++
 #include "AudioBoard.h"
-#include "BoardsZephyr/AudioKitEs8388v2.h"
+#include "AudioBoardZephyr/AudioKitEs8388v2.h"
 
 ```
 
