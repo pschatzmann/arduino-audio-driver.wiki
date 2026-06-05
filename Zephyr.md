@@ -7,8 +7,8 @@ So when using Zephyr this project is used to __link the devices with the corresp
 ```C++
 #include "AudioBoard.h"
 
-DriverPins my_pins;
-AudioBoard board(AudioDriverES8388, my_pins);
+DriverDeviceInfo my_info;
+AudioBoard board(AudioDriverES8388, my_info);
 
 void setup() {
   // add i2c codec
