@@ -1,4 +1,4 @@
-We are providing a DRAFT implementation for __Zephyr__. 
+I am providing a DRAFT implementation for __Zephyr__. 
 
 In Arduino and other microcontroller frameworks the pins are defined as integers and this library is used to define all relevant devices and the corresponding pins. In Zephyr however, the pins and related device logic is represented in the device tree. 
 
