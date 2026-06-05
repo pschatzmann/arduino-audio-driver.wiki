@@ -2,7 +2,7 @@ We are providing a DRAFT implementation for Zephyr.
 
 In Arduino and other microcontroller frameworks the pins are defined as integers and this library is used to define all relevant devices and the corresponding pins. In Zephyr however, the pins and related device logic is represented in the device tree. 
 
-So when using Zephyr this project is used to link the devices with the corresponding device tree definitions.
+So when using Zephyr this project is used to __link the devices with the corresponding device tree__ definitions.
 
 ```C++
 #include "AudioBoard.h"
