@@ -33,7 +33,7 @@ void setup() {
 ```
 ## Using a Predefined Board
 
-The predefined boards for zephyr can be found in the "DevicesZephyr" directory. You need to include the relevant board yourself:
+The predefined boards for zephyr can be found in the "AudioBoardZephyr" directory. You need to include the relevant board yourself:
 
 
 ```C++
