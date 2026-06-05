@@ -4,6 +4,8 @@ In Arduino and other microcontroller frameworks the pins are defined as integers
 
 So when using Zephyr this project is used to __link the devices with the corresponding device tree__ definitions and use those to manage the boards and setup the audio codecs.
 
+## Setting up your own Board
+
 ```C++
 #include "AudioBoard.h"
 
@@ -28,6 +30,16 @@ void setup() {
   //cfg.i2s.mode = MODE_SLAVE; 
   board.begin(cfg);   
 }
+```
+## Using a Predefined Board
+
+The predefined boards for zephyr can be found in the "DevicesZephyr" directory. You need to include the relevant board yourself:
+
+
+```C++
+#include "AudioBoard.h"
+#include "BoardsZephyr/AudioKitEs8388v2.h"
+
 ```
 
 
