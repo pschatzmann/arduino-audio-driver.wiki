@@ -6,7 +6,6 @@
 - [Stand‐Alone: Custom Boards](https://github.com/pschatzmann/arduino-audio-driver/wiki/Stand%E2%80%90Alone:-Custom-Boards)
 - [Using this Library w/o Arduino](https://github.com/pschatzmann/arduino-audio-driver/wiki/Using-this-Library-w-o-Arduino)
 - [How to add a new Codec/Board](https://github.com/pschatzmann/arduino-audio-driver/wiki/How-to-Add-a-New-Codec)
-
 - **Predefined Boards**
   - [AI Thinker AudioKit](https://github.com/pschatzmann/arduino-audio-driver/wiki/AI-Thinker-AudioKit)
   - [Espressif LyraT](https://github.com/pschatzmann/arduino-audio-driver/wiki/LyraT)
