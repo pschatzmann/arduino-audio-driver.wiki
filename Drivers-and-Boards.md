@@ -37,3 +37,10 @@ And it supports the following boards:
 - ESP32S3AISmartSpeaker (ES8311 & ES7210)
 - M5stackAtomEchoS3R
 - NoBoard 
+
+**Additional Board Documentation**
+  - [AI Thinker AudioKit](https://github.com/pschatzmann/arduino-audio-driver/wiki/AI-Thinker-AudioKit)
+  - [Espressif LyraT](https://github.com/pschatzmann/arduino-audio-driver/wiki/LyraT)
+  - [Espressif LyraT Mini](https://github.com/pschatzmann/arduino-audio-driver/wiki/LyraT-Mini)
+  - [ESP32-S3 AI Smart Speaker Development Board](https://github.com/pschatzmann/arduino-audio-driver/wiki/ESP32%E2%80%90S3-AI-Smart-Speaker-Development-Board)
+
