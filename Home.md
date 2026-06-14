@@ -1,4 +1,3 @@
-
 - [Introduction](https://github.com/pschatzmann/arduino-audio-driver/wiki/Introduction)
 - [Drivers and Boards](https://github.com/pschatzmann/arduino-audio-driver/wiki/Drivers-and-Boards)
 - [AudioTools](https://github.com/pschatzmann/arduino-audio-driver/wiki/AudioTools:-I2SCodecStream)
