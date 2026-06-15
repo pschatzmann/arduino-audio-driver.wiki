@@ -1,10 +1,14 @@
 
-This library privides the following drivers:
+## Drivers and Boards
+
+This library provides the following drivers:
 
 - AudioDriverAC101
 - AudioDriverAD1938
+- AudioDriverAW88298 (Zephyr)
 - AudioDriverCS42448
 - AudioDriverCS43l22
+- AudioDriverDA7212 (Zephyr)
 - AudioDriverES7210
 - AudioDriverES7243
 - AudioDriverES7243e
@@ -16,31 +20,41 @@ This library privides the following drivers:
   - AudioDriverES8388H1 (Volume Hack 1)
   - AudioDriverES8388H2 (Volume Hack 2)
   - AudioDriverES8388H3 (Volume Hack 3)
+- AudioDriverES8311_ES7210 (combined DAC/ADC)
+- AudioDriverES8311_ES7243 (combined DAC/ADC)
 - AudioDriverLyratMini
+- AudioDriverMAX98091 (Zephyr)
+- AudioDriverNAU8325
+- AudioDriverPCM1681 (Zephyr)
 - AudioDriverPCM3168
-  AudioDriverTAS5805M
-  AudioDriverWM8960
+- AudioDriverTAS2563 (Zephyr)
+- AudioDriverTAS5805M
+- AudioDriverTAS6422DAC (Zephyr)
+- AudioDriverTLV320AIC3110 (Zephyr)
+- AudioDriverTLV320DAC310x (Zephyr)
+- AudioDriverWM8904 (Zephyr)
+- AudioDriverWM8960
+- AudioDriverWM8962 (Zephyr)
 - AudioDriverWM8978
 - AudioDriverWM8994
-- AudioDriverNAU8325
 
 And it supports the following boards:
 
-- AudioKitAC101 
-- AudioKitEs8388V1 
-- AudioKitEs8388V2 
-- GenericCS43l22 
-- GenericWM8960 
+- AudioKitAC101
+- AudioKitEs8388V1
+- AudioKitEs8388V2
+- GenericCS43l22
+- GenericWM8960
 - LyratMini
-- LyratV42 
-- LyratV43 
+- LyratV42
+- LyratV43
 - ESP32S3AISmartSpeaker (ES8311 & ES7210)
 - M5stackAtomEchoS3R
-- NoBoard 
+- STM32F411Disco
+- NoBoard
 
 **Additional Board Documentation**
   - [AI Thinker AudioKit](https://github.com/pschatzmann/arduino-audio-driver/wiki/AI-Thinker-AudioKit)
   - [Espressif LyraT](https://github.com/pschatzmann/arduino-audio-driver/wiki/LyraT)
   - [Espressif LyraT Mini](https://github.com/pschatzmann/arduino-audio-driver/wiki/LyraT-Mini)
   - [ESP32-S3 AI Smart Speaker Development Board](https://github.com/pschatzmann/arduino-audio-driver/wiki/ESP32%E2%80%90S3-AI-Smart-Speaker-Development-Board)
-
