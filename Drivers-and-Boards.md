@@ -28,11 +28,13 @@ This library provides the following drivers:
 - AudioDriverNAU8325
 - AudioDriverPCM1681 
 - AudioDriverPCM3168
+- AudioDriverSGTL5000
 - AudioDriverTAS2563 
 - AudioDriverTAS5805M
 - AudioDriverTAS6422DAC 
 - AudioDriverTLV320AIC3110 
 - AudioDriverTLV320DAC310x 
+- AudioDriverWM8731
 - AudioDriverWM8904 
 - AudioDriverWM8960
 - AudioDriverWM8962 
