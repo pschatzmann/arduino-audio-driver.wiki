@@ -7,6 +7,7 @@ This library provides the following drivers:
 - AudioDriverAD1938
 - AudioDriverAW88298 
 - AudioDriverCS42448
+- AudioDriverCS42L51
 - AudioDriverCS43l22
 - AudioDriverDA7212 
 - AudioDriverES7210
