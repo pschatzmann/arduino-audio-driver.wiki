@@ -5,10 +5,10 @@ This library provides the following drivers:
 
 - AudioDriverAC101
 - AudioDriverAD1938
-- AudioDriverAW88298 (Zephyr)
+- AudioDriverAW88298 
 - AudioDriverCS42448
 - AudioDriverCS43l22
-- AudioDriverDA7212 (Zephyr)
+- AudioDriverDA7212 
 - AudioDriverES7210
 - AudioDriverES7243
 - AudioDriverES7243e
@@ -23,18 +23,18 @@ This library provides the following drivers:
 - AudioDriverES8311_ES7210 (combined DAC/ADC)
 - AudioDriverES8311_ES7243 (combined DAC/ADC)
 - AudioDriverLyratMini
-- AudioDriverMAX98091 (Zephyr)
+- AudioDriverMAX98091 
 - AudioDriverNAU8325
-- AudioDriverPCM1681 (Zephyr)
+- AudioDriverPCM1681 
 - AudioDriverPCM3168
-- AudioDriverTAS2563 (Zephyr)
+- AudioDriverTAS2563 
 - AudioDriverTAS5805M
-- AudioDriverTAS6422DAC (Zephyr)
-- AudioDriverTLV320AIC3110 (Zephyr)
-- AudioDriverTLV320DAC310x (Zephyr)
-- AudioDriverWM8904 (Zephyr)
+- AudioDriverTAS6422DAC 
+- AudioDriverTLV320AIC3110 
+- AudioDriverTLV320DAC310x 
+- AudioDriverWM8904 
 - AudioDriverWM8960
-- AudioDriverWM8962 (Zephyr)
+- AudioDriverWM8962 
 - AudioDriverWM8978
 - AudioDriverWM8994
 
