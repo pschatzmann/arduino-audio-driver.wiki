@@ -62,4 +62,4 @@ void setup() {
 void loop() {}
 ```
 
-In this case you would specify the I2S pins via the configuration of the I2SStream.
+In this case you would specify the I2S pins via the configuration of the I2SStream or your specific I2S API.
