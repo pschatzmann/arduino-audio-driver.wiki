@@ -29,7 +29,7 @@ You can also switch off the automatic SD initialization:
   kit.begin(cfg);
 ```
 
-In some exceptional cases you might want to use the SD of the AudioKit w/o setting up any AudioKitStream. In this case you have to initialize the SD SPI pins yourself:
+In some exceptional cases you might want to use the SD of the AudioKit w/o setting up any AudioBoardStream. In this case you have to initialize the SD SPI pins yourself:
 
 ```C++
 // These pins are defined in the HAL
