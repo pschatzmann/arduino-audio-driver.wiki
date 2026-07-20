@@ -66,3 +66,10 @@ The DIP Switches must be in the N/A, OFF, ON, OFF, OFF position. This has the ad
 4 Bit Mode
 The DIP Switches must be in the OFF, ON, ON, OFF, OFF position. The critical setting here is to activate CMD and DATA3.
 
+In order to avoid any conflicts with the SD library, I recommend to switch the sd initialization off:
+
+```C++
+  auto cfg = kit.defaultConfig();
+  cfg.sd_active = false;
+  kit.begin(cfg);
+```
