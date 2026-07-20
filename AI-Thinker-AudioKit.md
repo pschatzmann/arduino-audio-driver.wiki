@@ -20,14 +20,18 @@ Please note that an active SD drive might also deactivate some of the buttons be
 
 You can also switch off the automatic SD initialization:
 
+```C++
   auto cfg = kit.defaultConfig();
   cfg.bits_per_sample = 16;
   cfg.channels = 1;
   cfg.sample_rate = 8000;
   cfg.sd_active = false;
   kit.begin(cfg);
+```
+
 In some exceptional cases you might want to use the SD of the AudioKit w/o setting up any AudioKitStream. In this case you have to initialize the SD SPI pins yourself:
 
+```C++
 // These pins are defined in the HAL
 // #define PIN_AUDIO_KIT_SD_CARD_CS 13  
 // #define PIN_AUDIO_KIT_SD_CARD_MISO 2
@@ -37,6 +41,7 @@ In some exceptional cases you might want to use the SD of the AudioKit w/o setti
 void setup() {
     SPI.begin(PIN_AUDIO_KIT_SD_CARD_CLK, PIN_AUDIO_KIT_SD_CARD_MISO, PIN_AUDIO_KIT_SD_CARD_MOSI, PIN_AUDIO_KIT_SD_CARD_CS);
     ...
+```
 
 ### SDMMC Library
 The ESP32 provides an example to test the SDMMC which is using the following pins:
