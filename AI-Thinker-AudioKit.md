@@ -18,14 +18,14 @@ The working of the SD drive depends on the dip switches. Please check the docume
 
 Please note that an active SD drive might also deactivate some of the buttons because the same GPIOs are used.
 
-You can also switch off the automatic SD initialization:
+You can also switch the automatic SD initialization on or off:
 
 ```C++
   auto cfg = kit.defaultConfig();
   cfg.bits_per_sample = 16;
   cfg.channels = 1;
   cfg.sample_rate = 8000;
-  cfg.sd_active = false;
+  cfg.sd_active = true;
   kit.begin(cfg);
 ```
 
