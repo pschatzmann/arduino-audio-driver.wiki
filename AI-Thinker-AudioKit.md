@@ -46,6 +46,7 @@ void setup() {
 ### SDMMC Library
 The ESP32 provides an example to test the SDMMC which is using the following pins:
 
+```
   SD Card | ESP32
      D2       12
      D3       13
@@ -56,6 +57,8 @@ The ESP32 provides an example to test the SDMMC which is using the following pin
      VSS      GND
      D0       2  (add 1K pull up after flashing)
      D1       4
+```
+
 1 Bit Mode
 The DIP Switches must be in the N/A, OFF, ON, OFF, OFF position. This has the advantage that you can still use the KEY2 if you set the first Dip Switch to ON! The critical setting here is to activate CMD.
 
