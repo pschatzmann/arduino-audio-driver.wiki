@@ -48,6 +48,8 @@ And it supports the following boards:
 - AudioKitEs8388V2
 - GenericCS43l22
 - GenericWM8960
+- GenericES8311
+- GenericES8388
 - LyratMini
 - LyratV42
 - LyratV43
