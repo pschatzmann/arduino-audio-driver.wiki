@@ -24,3 +24,5 @@ Please have a look at the related [Examples](https://github.com/pschatzmann/ardu
 - Using a [standard board](https://github.com/pschatzmann/arduino-audio-driver/blob/main/examples/audiotools/audiotools-standard/audiotools-standard.ino)
 - Using a [custom board with pins defined](https://github.com/pschatzmann/arduino-audio-driver/blob/main/examples/audiotools/audiotools-custom-max/audiotools-custom-max.ino)
 - Using a [custom board w/o pin definitions](https://github.com/pschatzmann/arduino-audio-driver/blob/main/examples/audiotools/audiotools-custom-min/audiotools-custom-min.ino)
+
+If your board has some predefined keys you can use the [AudioBoardStream](https://pschatzmann.github.io/arduino-audio-tools/classaudio__tools_1_1_audio_board_stream.html) class (which is a specialized subclass of I2SCodecStream) which provides the necessary functionality to manage the handling of the keys.
