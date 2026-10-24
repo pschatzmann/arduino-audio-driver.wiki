@@ -56,6 +56,7 @@ And it supports the following boards:
 - ESP32S3AISmartSpeaker (ES8311 & ES7210)
 - M5stackAtomEchoS3R
 - STM32F411Disco
+- WaveshareESP32P4WIFI6
 - NoBoard
 
 **Additional Board Documentation**
