@@ -64,3 +64,4 @@ And it supports the following boards:
   - [Espressif LyraT](https://github.com/pschatzmann/arduino-audio-driver/wiki/LyraT)
   - [Espressif LyraT Mini](https://github.com/pschatzmann/arduino-audio-driver/wiki/LyraT-Mini)
   - [ESP32-S3 AI Smart Speaker Development Board](https://github.com/pschatzmann/arduino-audio-driver/wiki/ESP32%E2%80%90S3-AI-Smart-Speaker-Development-Board)
+  - [WaveshareESP32P4WIFI6](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-custom-boards/esp32-p4-wifi6-waveshare)
